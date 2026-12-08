@@ -59,7 +59,7 @@ Feel free to reach out for collaboration!
   <img src="assets/tv-guide.svg" width="100%" alt="TV guide: repositories"/>
 </p>
 
-[I2CS_Ex2](https://github.com/SALbestMAN/I2CS_Ex2) · [I2SE_Project](https://github.com/SALbestMAN/I2SE_Project) · [BrainTumor-MRI-Detector](https://github.com/SALbestMAN/BrainTumor-MRI-Detector) · [I2SE_Exe2](https://github.com/SALbestMAN/I2SE_Exe2) · [I2SE_Exe1](https://github.com/SALbestMAN/I2SE_Exe1) · [I2CS_Ex3](https://github.com/SALbestMAN/I2CS_Ex3)
+[SALBESTMANN](https://github.com/SALbestMAN/SALBESTMANN) · [I2SE_Project](https://github.com/SALbestMAN/I2SE_Project) · [I2SE_Exe2](https://github.com/SALbestMAN/I2SE_Exe2) · [I2SE_Exe1](https://github.com/SALbestMAN/I2SE_Exe1) · [I2CS_Ex3](https://github.com/SALbestMAN/I2CS_Ex3) · [I2CS_Ex2](https://github.com/SALbestMAN/I2CS_Ex2)
 
 <p align="center">
   <img src="assets/channels.svg" width="100%" alt="Channels: top languages"/>

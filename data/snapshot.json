@@ -4,7 +4,7 @@
  "bio": "I’m a Computer Science student with a strong passion for both programming and graphic design.",
  "location": "마스아데, 골란 고원",
  "followers": 2,
- "public_repos": 8,
+ "public_repos": 7,
  "total_stars": 1,
  "working_on": "SALBESTMANN",
  "languages": [
@@ -43,12 +43,6 @@
    "language": null
   },
   {
-   "name": "BrainTumor-MRI-Detector",
-   "description": "",
-   "stars": 0,
-   "language": null
-  },
-  {
    "name": "I2SE_Exe2",
    "description": " A platform designed for live lectures, allowing students to register their attendance by scanning a dynamic QR code displayed on the screen. Lecturers can manage attendance in real time, create polls, receive anonymous questions, annotate presentation slides, and use AI tools to generate lecture summaries and assist with homework.",
    "stars": 0,
@@ -65,16 +59,22 @@
    "description": "",
    "stars": 0,
    "language": "Java"
+  },
+  {
+   "name": "I2CS_Ex2",
+   "description": "This is part the third assignment in the introduction to computer Science course at Ariel University and is referred to as Exercise 2.",
+   "stars": 1,
+   "language": "Java"
   }
  ],
  "stats": {
-  "contrib": 645,
-  "commits": 630,
+  "contrib": 680,
+  "commits": 665,
   "prs": 0,
   "followers": 2
  },
- "year_total": 645,
- "last26_total": 431,
+ "year_total": 680,
+ "last26_total": 466,
  "streak_current": 1,
  "streak_longest": 7,
  "weeks": [
@@ -305,7 +305,7 @@
   ],
   [
    0,
-   8,
+   43,
    0,
    0,
    0,
